@@ -1,0 +1,328 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+    background-color: #11151c;
+    color: #f3f4f6;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: #11151c;
+    padding: 24px 0;
+    border-bottom: 1px solid #303744;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo-divider {
+    color: #7d8797;
+}
+
+.logo-name {
+    color: #a8c8e8;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    color: #c4cbd5;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+
+.navigation a:hover {
+    color: #ffffff;
+}
+
+
+/* HERO */
+
+.hero {
+    background-color: #1b222d;
+    padding: 100px 0;
+    background-image: linear-gradient(
+        90deg,
+        #1b222d 0%,
+        #1b222d 55%,
+        #222c3a 100%
+    );
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.eyebrow {
+    color: #a8c8e8;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 {
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: 3px;
+    color: #f9faf8;
+    margin: 0 0 30px;
+}
+
+.hero-description {
+    color: #c4cbd5;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 420px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #7b9fc8;
+    color: #11151c;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    padding: 16px 30px;
+    border: 1px solid #a8c8e8;
+    transition: background-color 0.2s;
+}
+
+.hero-button:hover {
+    background-color: #a8c8e8;
+}
+
+.hero-image {
+    flex: 1;
+    position: relative;
+}
+
+.hero-image img {
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    border: 1px solid #566477;
+    /*filter: grayscale(70%);*/
+}
+
+
+/* INFORMATION */
+
+.information {
+    background-color: #11151c;
+    padding: 90px 0 110px;
+    text-align: center;
+}
+
+.section-label {
+    color: #8caed4;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.information h2 {
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #f9faf8;
+    margin: 0 0 60px;
+}
+
+.information-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.information-card {
+    width: 220px;
+    text-align: left;
+}
+
+.card-image {
+    border: 1px solid #526174;
+    padding: 5px;
+    margin-bottom: 25px;
+}
+
+.information-card img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.information-card h3 {
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #a8c8e8;
+    margin-bottom: 12px;
+}
+
+.information-card p {
+    color: #aeb7c4;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* QUOTE */
+
+.quote-section {
+    background-color: #202936;
+    padding: 110px 0;
+    border-top: 1px solid #303744;
+    border-bottom: 1px solid #303744;
+}
+
+.quote-container {
+    width: 800px;
+    margin: 0 auto;
+}
+
+.quote-label {
+    color: #8caed4;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.quote {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.5;
+    color: #e5e7eb;
+    margin: 0;
+}
+
+.quote-author {
+    color: #a8c8e8;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-align: right;
+    margin-top: 35px;
+}
+
+
+/* CALL TO ACTION */
+
+.signup-section {
+    background-color: #11151c;
+    padding: 100px 0;
+}
+
+.signup-container {
+    background-color: #263547;
+    border: 1px solid #526174;
+    padding: 55px 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.signup-text {
+    flex: 1;
+}
+
+.signup-text h3 {
+    color: #f9faf8;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin: 0 0 15px;
+}
+
+.signup-text p:last-child {
+    color: #c4cbd5;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.signup-button {
+    display: inline-block;
+    color: #f9faf8;
+    border: 1px solid #a8c8e8;
+    padding: 15px 30px;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+.signup-button:hover {
+    background-color: #354a62;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #0b0e13;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 1px solid #303744;
+}
+
+.footer p {
+    color: #aeb7c4;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+}
+
+.footer-small {
+    color: #6f7b8b !important;
+    font-size: 11px !important;
+    letter-spacing: 0 !important;
+}
