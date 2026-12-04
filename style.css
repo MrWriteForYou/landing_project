@@ -5,8 +5,13 @@
 body {
     margin: 0;
     font-family: "Oswald", sans-serif;
+<<<<<<< HEAD
     background-color: #3a3a3a;
     color: #fdfdfd;
+=======
+    background-color: #11151c;
+    color: #f3f4f6;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
 }
 
 a {
@@ -22,8 +27,14 @@ a {
 /* HEADER */
 
 .header {
+<<<<<<< HEAD
     background-color: #000000;
     padding: 24px 0;
+=======
+    background-color: #11151c;
+    padding: 24px 0;
+    border-bottom: 1px solid #303744;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
 }
 
 .header-content {
@@ -41,13 +52,28 @@ a {
     letter-spacing: 2px;
 }
 
+<<<<<<< HEAD
+=======
+.logo-divider {
+    color: #7d8797;
+}
+
+.logo-name {
+    color: #a8c8e8;
+}
+
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
 .navigation {
     display: flex;
     gap: 30px;
 }
 
 .navigation a {
+<<<<<<< HEAD
     color: #cccccc;
+=======
+    color: #c4cbd5;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 14px;
     letter-spacing: 1px;
     transition: color 0.2s;
@@ -61,6 +87,7 @@ a {
 /* HERO */
 
 .hero {
+<<<<<<< HEAD
     background-color: #4e4e4e;
     padding: 100px 0;
     background-image: linear-gradient(
@@ -68,6 +95,15 @@ a {
         #5e5e5e 0%,
         #6e6e6e 55%,
         #8e8e8e 100%
+=======
+    background-color: #1b222d;
+    padding: 100px 0;
+    background-image: linear-gradient(
+        90deg,
+        #1b222d 0%,
+        #1b222d 55%,
+        #222c3a 100%
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     );
 }
 
@@ -83,7 +119,11 @@ a {
 }
 
 .eyebrow {
+<<<<<<< HEAD
     color: #f18080;
+=======
+    color: #a8c8e8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 14px;
     font-weight: 700;
     letter-spacing: 5px;
@@ -95,12 +135,20 @@ a {
     font-weight: 900;
     line-height: 0.95;
     letter-spacing: 3px;
+<<<<<<< HEAD
     color: #fdfdfd;
+=======
+    color: #f9faf8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     margin: 0 0 30px;
 }
 
 .hero-description {
+<<<<<<< HEAD
     color: #fadede;
+=======
+    color: #c4cbd5;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 18px;
     line-height: 1.7;
     max-width: 420px;
@@ -109,17 +157,30 @@ a {
 
 .hero-button {
     display: inline-block;
+<<<<<<< HEAD
     background-color: #ffdede;
     color: #ffffff;
+=======
+    background-color: #7b9fc8;
+    color: #11151c;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 13px;
     font-weight: 900;
     letter-spacing: 2px;
     padding: 16px 30px;
+<<<<<<< HEAD
+=======
+    border: 1px solid #a8c8e8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     transition: background-color 0.2s;
 }
 
 .hero-button:hover {
+<<<<<<< HEAD
     background-color: #fdfdfd;
+=======
+    background-color: #a8c8e8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
 }
 
 .hero-image {
@@ -131,7 +192,11 @@ a {
     width: 50%;
     height: 50%;
     object-fit: cover;
+<<<<<<< HEAD
     border: 5px solid #ffffff;
+=======
+    border: 1px solid #566477;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     /*filter: grayscale(70%);*/
 }
 
@@ -139,14 +204,23 @@ a {
 /* INFORMATION */
 
 .information {
+<<<<<<< HEAD
     background-color: #252525;
+=======
+    background-color: #11151c;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     padding: 90px 0 110px;
     text-align: center;
 }
 
 .section-label {
+<<<<<<< HEAD
     color: #cacaca;
     font-size: 18px;
+=======
+    color: #8caed4;
+    font-size: 12px;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-weight: 700;
     letter-spacing: 4px;
     margin-bottom: 15px;
@@ -172,7 +246,11 @@ a {
 }
 
 .card-image {
+<<<<<<< HEAD
     border: 1px solid #808080;
+=======
+    border: 1px solid #526174;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     padding: 5px;
     margin-bottom: 25px;
 }
@@ -188,12 +266,20 @@ a {
     font-size: 15px;
     font-weight: 900;
     letter-spacing: 1px;
+<<<<<<< HEAD
     color: #e0e0e0;
+=======
+    color: #a8c8e8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     margin-bottom: 12px;
 }
 
 .information-card p {
+<<<<<<< HEAD
     color: #fadede;
+=======
+    color: #aeb7c4;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 14px;
     line-height: 1.7;
     margin: 0;
@@ -203,10 +289,17 @@ a {
 /* QUOTE */
 
 .quote-section {
+<<<<<<< HEAD
     background-color: #888888;
     padding: 110px 0;
     border-top: 1px solid #777777;
     border-bottom: 1px solid #444444;
+=======
+    background-color: #202936;
+    padding: 110px 0;
+    border-top: 1px solid #303744;
+    border-bottom: 1px solid #303744;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
 }
 
 .quote-container {
@@ -215,7 +308,11 @@ a {
 }
 
 .quote-label {
+<<<<<<< HEAD
     color: #ffffff;
+=======
+    color: #8caed4;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 4px;
@@ -232,7 +329,11 @@ a {
 }
 
 .quote-author {
+<<<<<<< HEAD
     color: #ffffff;
+=======
+    color: #a8c8e8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 14px;
     font-weight: 900;
     letter-spacing: 2px;
@@ -244,12 +345,21 @@ a {
 /* CALL TO ACTION */
 
 .signup-section {
+<<<<<<< HEAD
     background-color: #4e4e4e;
+=======
+    background-color: #11151c;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     padding: 100px 0;
 }
 
 .signup-container {
+<<<<<<< HEAD
     background-color: #707070;
+=======
+    background-color: #263547;
+    border: 1px solid #526174;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     padding: 55px 70px;
 
     display: flex;
@@ -263,7 +373,11 @@ a {
 }
 
 .signup-text h3 {
+<<<<<<< HEAD
     color: #ffffff;
+=======
+    color: #f9faf8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 25px;
     font-weight: 900;
     letter-spacing: 1px;
@@ -271,7 +385,11 @@ a {
 }
 
 .signup-text p:last-child {
+<<<<<<< HEAD
     color: #d3d3d3;
+=======
+    color: #c4cbd5;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 15px;
     line-height: 1.6;
     margin: 0;
@@ -279,8 +397,13 @@ a {
 
 .signup-button {
     display: inline-block;
+<<<<<<< HEAD
     color: #ffffff;
     border: 1px solid #ffbebe;
+=======
+    color: #f9faf8;
+    border: 1px solid #a8c8e8;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     padding: 15px 30px;
     font-size: 13px;
     font-weight: 900;
@@ -290,13 +413,18 @@ a {
 }
 
 .signup-button:hover {
+<<<<<<< HEAD
     background-color: #ff8888;
+=======
+    background-color: #354a62;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
 }
 
 
 /* FOOTER */
 
 .footer {
+<<<<<<< HEAD
     background-color: #000000;
     text-align: center;
     padding: 35px 20px;
@@ -304,13 +432,27 @@ a {
 
 .footer p {
     color: #ffffff;
+=======
+    background-color: #0b0e13;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 1px solid #303744;
+}
+
+.footer p {
+    color: #aeb7c4;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 12px;
     letter-spacing: 2px;
     margin: 0 0 10px;
 }
 
 .footer-small {
+<<<<<<< HEAD
     color: #f1f1f1 !important;
+=======
+    color: #6f7b8b !important;
+>>>>>>> 632c6051ccd93649443f42e708d03f567a730287
     font-size: 11px !important;
     letter-spacing: 0 !important;
 }
